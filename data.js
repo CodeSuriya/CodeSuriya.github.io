@@ -46,6 +46,9 @@ PF.tools = [
   {id:'tableau',n:'Tableau',             brand:'tableau'},
   {id:'sql',    n:'SQL',                 glyph:'db'},
   {id:'py',     n:'Python · Pandas',     brand:'py'},
+  {id:'pyvid',  n:'Python · OpenCV · FFmpeg', glyph:'film'},
+  {id:'librosa',n:'librosa beat detection', glyph:'wave'},
+  {id:'freesound', n:'Freesound API (CC0 music)', glyph:'music'},
   {id:'pbi',    n:'Power BI',            tile:['▮','#F2C811']}
 ];
 
@@ -59,11 +62,31 @@ PF.glyphs = {
   check:'<rect x="4" y="4" width="16" height="16" rx="3"/><path d="m8.5 12 2.5 2.5 4.5-5"/>',
   frame:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/>',
   db:'<ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/>',
-  bars:'<path d="M6 20V11M12 20V5M18 20v-6"/>'
+  bars:'<path d="M6 20V11M12 20V5M18 20v-6"/>',
+  film:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M5 7h14M5 17h14M8 3v4M12 3v4M16 3v4M8 17v4M12 17v4M16 17v4"/>',
+  wave:'<path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 11v2M21 12h0"/>',
+  music:'<path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/>'
 };
 
 /* ---------------- projects ---------------- */
 PF.projects = [
+ {id:'video', n:'PAV AI Video Editor', sub:'Raw footage → ready Reel', d:['sm'], t:['claude', 'pyvid', 'librosa', 'freesound'], w:'Oct – Nov 2026', when:'October – November 2026', type:'Company project', live:false,
+  kpis:[['½ day','of manual editing per Reel handed to the tool'],['3','music versions delivered per video'],['9:16','vertical 1080×1920, beat-synced']],
+  summary:'An AI video editor that turns raw event footage into a finished, on-brand Instagram Reel with music cut to the beat, ready to download and post.',
+  facts:[['Context','Social media lead generation for an event production company'],['Role','Business analyst and builder'],['Timeline','October – November 2026'],['Deliverable','Claude Project with editing toolkit, brand rules and automatic quality checks']],
+  asis:['Editor picks shots by hand','Cuts and captions set manually','Music searched and timed by ear','Brand feedback repeated every video','About half a day per Reel'],
+  tobe:['Drop raw footage in the kit folder','AI reviews shots and writes the story','Edit plan rendered on the music beat','Automatic quality check','3 versions with different music to choose from'],
+  exhibitCap:'Exhibit 01 — Reel production before and after the AI editor',
+  results:['Raw footage becomes a finished 15–25 second vertical Reel, so the team reviews and posts instead of editing from scratch.','Stakeholder feedback is written once as permanent brand rules (one font, captions, no client names, full-screen clips) and applied to every video.','Each video comes in three versions with different music, so the team picks one instead of asking for repeated changes.','Management approved the first tool-made edit for use on the company\'s social channels.'],
+  problem:'Management wanted frequent, high-quality Reels for lead generation, but each one was edited by hand: choosing shots, timing cuts and captions, and finding music. The same brand feedback had to be repeated on every video.',
+  objectives:['Turn raw footage into a post-ready Reel with minimal effort','Apply brand and content rules consistently on every video','Include music that is cleared for commercial use and never reused','Keep a human review before anything is posted'],
+  questions:['What should a Reel show about the company: equipment, or the full event experience?','Which on-screen details must never appear (client names, logos, flags)?','Where does music come from, and who owns the rights?','How does the team choose between versions without endless revisions?'],
+  approach:['Prototyped by re-editing two past event videos into Reels and sharing them with management for feedback.','Turned each round of feedback into written brand rules: full-screen vertical clips, one font, three captions telling one story, no client names or logos.','Built a toolkit: an editor that renders an edit plan to video, beat detection to snap every cut to the music, and a QA check for frozen, blank or flash frames.','Connected free Creative Commons 0 music with a used-tracks list so every final video has unique music; added modes for trending songs and the team\'s own music files.','Packaged it as a Claude Project with a kit folder, so the editing team can start a new video in one message.'],
+  decisions:[{d:'Deliver three music versions of the same edit.',t:'More rendering per video.',o:'One-at-a-time music changes were slowing approvals.',l:'Offer a choice up front to cut revision loops.'},
+   {d:'Write stakeholder feedback into permanent rules instead of fixing each video.',t:'More upfront work.',o:'The same corrections kept coming back.',l:'Turn feedback into a standard, not a one-off fix.'},
+   {d:'Export trending songs as silent, beat-cut videos and add the song inside Instagram.',t:'One extra step when posting.',o:'Copyrighted songs in the file get muted or removed.',l:'Design around platform rules.'}],
+  notes:['Showing a rough prototype early brought out the real brand expectations.','Positioning guidance belongs in shot choice, not in on-screen labels.','Automatic QA catches the small errors people miss on a phone screen.']},
+
  {id:'leads', n:'AI Sales Lead Pipeline', sub:'Research · BANT · SPANCO', d:['sp'], t:['claude', 'apollo', 'sheets', 'gdrive'], w:'Oct 2026 – Now', when:'Oct 2026 – present', type:'Company project', live:false,
   kpis:[['~2 min','to research and score a lead'],['2','markets: UAE and KSA'],['6','SPANCO stages tracked']],
   summary:'An AI research pipeline that finds B2B prospects, researches each company, scores it with BANT and hands qualified leads to the sales team with a stage tracker.',
