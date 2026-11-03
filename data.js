@@ -7,6 +7,7 @@ PF.domains = [
   {id:'ev', n:'Event\nOperations',        c:'#b8860b'},
   {id:'fl', n:'Fleet &\nTransport',       c:'#20867a'},
   {id:'sm', n:'Social Media\nMarketing',  c:'#b4569b'},
+  {id:'vp', n:'Video\nProduction',       c:'#e64980'},
   {id:'ib', n:'Invoicing &\nBilling',     c:'#3d7fd1'},
   {id:'se', n:'Staff Expense\nClaims',    c:'#5f8f2a'},
   {id:'su', n:'Supplier\nPayments',       c:'#c9771f'},
@@ -70,10 +71,10 @@ PF.glyphs = {
 
 /* ---------------- projects ---------------- */
 PF.projects = [
- {id:'video', n:'PAV AI Video Editor', sub:'Raw footage → ready Reel', d:['sm'], t:['claude', 'pyvid', 'librosa', 'freesound'], w:'Oct – Nov 2026', when:'October – November 2026', type:'Company project', live:false,
+ {id:'video', n:'PAV AI Video Editor', sub:'Raw footage → ready Reel', d:['vp'], t:['claude', 'pyvid', 'librosa', 'freesound'], w:'Oct – Nov 2026', when:'October – November 2026', type:'Company project', live:false,
   kpis:[['½ day','of manual editing per Reel handed to the tool'],['3','music versions delivered per video'],['9:16','vertical 1080×1920, beat-synced']],
   summary:'An AI video editor that turns raw event footage into a finished, on-brand Instagram Reel with music cut to the beat, ready to download and post.',
-  facts:[['Context','Social media lead generation for an event production company'],['Role','Business analyst and builder'],['Timeline','October – November 2026'],['Deliverable','Claude Project with editing toolkit, brand rules and automatic quality checks']],
+  facts:[['Context','Event video production for social media lead generation'],['Role','Business analyst and builder'],['Timeline','October – November 2026'],['Deliverable','Claude Project with editing toolkit, brand rules and automatic quality checks']],
   asis:['Editor picks shots by hand','Cuts and captions set manually','Music searched and timed by ear','Brand feedback repeated every video','About half a day per Reel'],
   tobe:['Drop raw footage in the kit folder','AI reviews shots and writes the story','Edit plan rendered on the music beat','Automatic quality check','3 versions with different music to choose from'],
   exhibitCap:'Exhibit 01 — Reel production before and after the AI editor',
