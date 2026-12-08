@@ -431,6 +431,14 @@ footer a:hover{color:var(--primary)}
 .cv-p{left:12px}.cv-n{right:12px}
 .cv-p:hover,.cv-n:hover{border-color:var(--primary);color:var(--primary)}
 @media (max-width:640px){.cv{padding:10px}.cv-top{flex-direction:column;align-items:flex-start}.cv-t{font-size:1.05rem}}
+/* portrait: shoulders run past the card edges, no side gaps */
+.portrait{left:-4%;width:108%;top:96px;bottom:0;height:auto;transform:none}
+.portrait img{width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 0}
+@media (min-width:981px){.panel{min-height:790px}.panel .note{max-width:116px;right:18px}}
+@media (min-width:981px) and (max-width:1200px){.panel .note{max-width:104px;right:8px}}
+@media (min-width:521px){.portrait{top:52px}.floats .float{padding:14px 16px}.floats .float.f1 p{font-size:1.15rem}.floats .bars{height:56px}.floats .float.f2 .fcap{margin-top:20px}}
+@media (min-width:521px) and (max-width:980px){.panel{width:100%;max-width:540px;justify-self:center;height:790px}}
+@media (max-width:520px){.panel{padding-bottom:0;gap:0}.panel .note{margin-bottom:12px}.portrait{position:relative;left:auto;top:auto;width:auto;margin:0 calc(-14px - 4.5%)}.portrait img{height:auto}.floats{margin:0 -14px;gap:0}.floats .float{border-width:1px 0 0;box-shadow:none}}
 </style>
 </head>
 <body>
